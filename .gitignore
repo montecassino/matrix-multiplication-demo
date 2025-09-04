@@ -1,0 +1,15 @@
+# Go
+/go/**/bin/
+/go/**/pkg/
+
+# Rust
+/rust/**/target/
+/rust/**/Cargo.lock
+
+# Editor-specific files
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
